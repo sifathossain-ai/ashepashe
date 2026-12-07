@@ -1,0 +1,404 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": {
+        "name": "Sifat Hossain",
+        "education": "Daffodil International University",
+        "profilePic": "sifat.jpg",
+        "profileStatus": "active",
+        "isVerified": true
+      },
+      "content": "The quiet morning carried a soft breeze across empty street, where scattered leaves danced without rhythm. A cat stretched lazily near a wooden bench, blinking at the rising sun.",
+      "media": null,
+      "location": "Daffodil Smart City",
+      "stats": {
+        "likes": 999999,
+        "comments": 12000,
+        "shares": 123000,
+        "saves": 123000
+      },
+      "engagement": {
+        "liked": false,
+        "saved": false
+      },
+      "postType": "social",
+      "timestamp": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "user": {
+        "name": "Ayesha Rahman",
+        "education": "University of Dhaka",
+        "profilePic": "woman.jpg",
+        "profileStatus": "deactive",
+        "isVerified": false
+      },
+      "content": "Beautiful sunset at campus today! 🌅",
+      "media": "woman.jpg",
+      "location": "University Campus",
+      "stats": {
+        "likes": 2450,
+        "comments": 156,
+        "shares": 89,
+        "saves": 342
+      },
+      "engagement": {
+        "liked": true,
+        "saved": false
+      },
+      "postType": "social",
+      "timestamp": "2024-01-15T14:20:00Z"
+    },
+    {
+      "id": 3,
+      "user": {
+        "name": "Rahim Khan",
+        "education": "BUET",
+        "profilePic": "man1.jpg",
+        "profileStatus": "active",
+        "isVerified": true
+      },
+      "content": "Emergency: Need O+ blood donor urgently at Medical College Hospital. Please help!",
+      "media": null,
+      "location": "Medical College Hospital",
+      "stats": {
+        "likes": 890,
+        "comments": 234,
+        "shares": 567,
+        "saves": 123
+      },
+      "engagement": {
+        "liked": false,
+        "saved": true
+      },
+      "postType": "emergency",
+      "timestamp": "2024-01-15T09:15:00Z"
+    },
+    {
+      "id": 4,
+      "user": {
+        "name": "Fatima Begum",
+        "education": "Jahangirnagar University",
+        "profilePic": "profile.jpg",
+        "profileStatus": "active",
+        "isVerified": false
+      },
+      "content": "Cultural festival happening this weekend! Don't miss out on the fun.",
+      "media": "man1.jpg",
+      "location": "University Auditorium",
+      "stats": {
+        "likes": 1567,
+        "comments": 289,
+        "shares": 445,
+        "saves": 678
+      },
+      "engagement": {
+        "liked": true,
+        "saved": true
+      },
+      "postType": "event",
+      "timestamp": "2024-01-14T16:45:00Z"
+    },
+    {
+      "id": 5,
+      "user": {
+        "name": "Tanvir Ahmed",
+        "education": "DU Engineering",
+        "profilePic": "sifat.jpg",
+        "profileStatus": "deactive",
+        "isVerified": true
+      },
+      "content": "Alert: Heavy traffic jam at Mirpur road due to construction. Please take alternative routes.",
+      "media": null,
+      "location": "Mirpur Road",
+      "stats": {
+        "likes": 25,
+        "comments": 6,
+        "shares": 1,
+        "saves": 0
+      },
+      "engagement": {
+        "liked": false,
+        "saved": false
+      },
+      "postType": "alert",
+      "timestamp": "2024-01-15T08:00:00Z"
+    },
+    {
+      "id": 6,
+      "user": {
+        "name": "Nadia Islam",
+        "education": "Brac University",
+        "profilePic": "woman.jpg",
+        "profileStatus": "deactive",
+        "isVerified": false
+      },
+      "content": "Just completed my morning walk. The weather is perfect for outdoor activities!",
+      "media": "img",
+      "location": "Dhanmondi Lake",
+      "stats": {
+        "likes": 890,
+        "comments": 45,
+        "shares": 23,
+        "saves": 67
+      },
+      "engagement": {
+        "liked": true,
+        "saved": false
+      },
+      "postType": "social",
+      "timestamp": "2024-01-15T07:30:00Z"
+    },
+    {
+      "id": 7,
+      "user": {
+        "name": "Rafiul Hasan",
+        "education": "North South University",
+        "profilePic": "man2.jpg",
+        "profileStatus": "active",
+        "isVerified": true
+      },
+      "content": "Finally finished my semester project! Feeling relieved and proud of the hard work.",
+      "media": null,
+      "location": "NSU Campus",
+      "stats": {
+        "likes": 678,
+        "comments": 123,
+        "shares": 45,
+        "saves": 90
+      },
+      "engagement": {
+        "liked": false,
+        "saved": false
+      },
+      "postType": "social",
+      "timestamp": "2024-01-16T11:00:00Z"
+    },
+    {
+      "id": 8,
+      "user": {
+        "name": "Mithila Akter",
+        "education": "Eden College",
+        "profilePic": "woman4.jpg",
+        "profileStatus": "active",
+        "isVerified": false
+      },
+      "content": "আজকের সকালটা কেমন শান্ত! রোদের উষ্ণতা আর কফির ঘ্রাণে দিনটা শুরু করলাম ☕️🌤️",
+      "media": "woman.jpg",
+      "location": "Mohammadpur",
+      "stats": {
+        "likes": 980,
+        "comments": 67,
+        "shares": 12,
+        "saves": 34
+      },
+      "engagement": {
+        "liked": true,
+        "saved": true
+      },
+      "postType": "social",
+      "timestamp": "2024-01-16T07:15:00Z"
+    },
+    {
+      "id": 9,
+      "user": {
+        "name": "Arif Chowdhury",
+        "education": "IUT",
+        "profilePic": "man3.jpg",
+        "profileStatus": "active",
+        "isVerified": true
+      },
+      "content": "Workshop on AI and Machine Learning tomorrow at the main hall. Everyone’s welcome!",
+      "media": null,
+      "location": "IUT Auditorium",
+      "stats": {
+        "likes": 420,
+        "comments": 78,
+        "shares": 112,
+        "saves": 55
+      },
+      "engagement": {
+        "liked": true,
+        "saved": false
+      },
+      "postType": "event",
+      "timestamp": "2024-01-16T10:00:00Z"
+    },
+    {
+      "id": 10,
+      "user": {
+        "name": "Ruma Khatun",
+        "education": "Rajshahi University",
+        "profilePic": "woman2.jpg",
+        "profileStatus": "active",
+        "isVerified": false
+      },
+      "content": "দুপুরের এই বৃষ্টি হঠাৎ মনটা ভিজিয়ে দিল। ☔️🌧️",
+      "media": "rain.jpg",
+      "location": "Rajshahi University Gate",
+      "stats": {
+        "likes": 1450,
+        "comments": 120,
+        "shares": 75,
+        "saves": 210
+      },
+      "engagement": {
+        "liked": true,
+        "saved": false
+      },
+      "postType": "social",
+      "timestamp": "2024-01-16T13:45:00Z"
+    },
+    {
+      "id": 11,
+      "user": {
+        "name": "Sajid Hasan",
+        "education": "AIUB",
+        "profilePic": "man4.jpg",
+        "profileStatus": "deactive",
+        "isVerified": false
+      },
+      "content": "Can’t believe how fast this year is moving! Already mid-January.",
+      "media": null,
+      "location": "AIUB Campus",
+      "stats": {
+        "likes": 320,
+        "comments": 45,
+        "shares": 9,
+        "saves": 22
+      },
+      "engagement": {
+        "liked": false,
+        "saved": false
+      },
+      "postType": "social",
+      "timestamp": "2024-01-16T09:20:00Z"
+    },
+    {
+      "id": 12,
+      "user": {
+        "name": "Mim Rahman",
+        "education": "Chittagong University",
+        "profilePic": "woman4.jpg",
+        "profileStatus": "active",
+        "isVerified": true
+      },
+      "content": "চট্টগ্রামের পাহাড়ের ভেতর আজ সূর্যাস্তটা ছিল অন্যরকম সুন্দর। ❤️🌄",
+      "media": "man1.jpg",
+      "location": "Chittagong Hills",
+      "stats": {
+        "likes": 1876,
+        "comments": 190,
+        "shares": 88,
+        "saves": 210
+      },
+      "engagement": {
+        "liked": true,
+        "saved": true
+      },
+      "postType": "social",
+      "timestamp": "2024-01-16T17:30:00Z"
+    },
+    {
+      "id": 13,
+      "user": {
+        "name": "Mahmudul Alam",
+        "education": "Khulna University",
+        "profilePic": "man5.jpg",
+        "profileStatus": "active",
+        "isVerified": false
+      },
+      "content": "Power outage in the area again. Hope the maintenance team fixes it soon.",
+      "media": null,
+      "location": "Khulna City",
+      "stats": {
+        "likes": 56,
+        "comments": 18,
+        "shares": 4,
+        "saves": 2
+      },
+      "engagement": {
+        "liked": false,
+        "saved": false
+      },
+      "postType": "alert",
+      "timestamp": "2024-01-16T19:00:00Z"
+    },
+    {
+      "id": 14,
+      "user": {
+        "name": "Farzana Yeasmin",
+        "education": "RUET",
+        "profilePic": "man6.jpg",
+        "profileStatus": "active",
+        "isVerified": true
+      },
+      "content": "আজ মা’র রান্না করা খিচুড়ি খেয়ে মনে হলো শীতকাল সত্যিই এসে গেছে 😋🍲",
+      "media": "techfair.jpg",
+      "location": "Home",
+      "stats": {
+        "likes": 2350,
+        "comments": 305,
+        "shares": 87,
+        "saves": 432
+      },
+      "engagement": {
+        "liked": true,
+        "saved": false
+      },
+      "postType": "social",
+      "timestamp": "2024-01-16T14:10:00Z"
+    },
+    {
+      "id": 15,
+      "user": {
+        "name": "Noman Islam",
+        "education": "UIU",
+        "profilePic": "man7.jpg",
+        "profileStatus": "deactive",
+        "isVerified": false
+      },
+      "content": "Excited to attend the tech startup fair this weekend! 🚀",
+      "media": "techfair.jpg",
+      "location": "BICC Dhaka",
+      "stats": {
+        "likes": 980,
+        "comments": 123,
+        "shares": 67,
+        "saves": 230
+      },
+      "engagement": {
+        "liked": true,
+        "saved": true
+      },
+      "postType": "event",
+      "timestamp": "2024-01-17T12:00:00Z"
+    },
+    {
+      "id": 16,
+      "user": {
+        "name": "Rafi Ahmed",
+        "education": "Daffodil International University",
+        "profilePic": "man7.jpg",
+        "profileStatus": "active",
+        "isVerified": true
+      },
+      "content": "আজকের ক্লাসে সবাই হেসে খেলে সময় কাটালাম। মজার একটা দিন ছিল 🎉",
+      "media": "woman.jpg",
+      "location": "DIU Campus",
+      "stats": {
+        "likes": 745,
+        "comments": 88,
+        "shares": 22,
+        "saves": 54
+      },
+      "engagement": {
+        "liked": true,
+        "saved": false
+      },
+      "postType": "social",
+      "timestamp": "2024-01-17T15:00:00Z"
+    }
+  ]
+}
